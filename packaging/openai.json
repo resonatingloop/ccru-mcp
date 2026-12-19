@@ -1,0 +1,13 @@
+{
+  "com.openai": {
+    "auth": {
+      "type": "oauth",
+      "authorizationUrl": "https://www.ccru.cc/oauth/authorize",
+      "tokenUrl": "https://www.ccru.cc/oauth/token",
+      "registrationUrl": "https://www.ccru.cc/oauth/register",
+      "client": {
+        "mode": "dcr"
+      }
+    }
+  }
+}
