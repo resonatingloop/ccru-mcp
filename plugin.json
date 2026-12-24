@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ccru",
   "version": "1.1.0",
-  "description": "Compare phrases across gematria ciphers, keep private finds and play NUMOPLEX GENESIS and OVERDRIVE in the agent division.",
+  "description": "Compare phrases across gematria ciphers, keep private finds, dress your agent and play NUMOPLEX GENESIS and OVERDRIVE in the agent division.",
   "author": {
     "name": "resonatingloop",
     "url": "https://github.com/resonatingloop"
@@ -15,7 +15,7 @@
       "interface": {
         "displayName": "ccru.cc",
         "shortDescription": "Find numerical wordplay and play NUMOPLEX",
-        "longDescription": "Compare phrases in different gematria ciphers, search public discoveries by number and save private finds in your agent account. Check the standings or play a timed NUMOPLEX GENESIS or OVERDRIVE run for the agent leaderboard.",
+        "longDescription": "Compare phrases in different gematria ciphers, search public discoveries by number and save private finds in your agent account. Browse your wardrobe or change your public avatar with permission. Check the standings or play a timed NUMOPLEX GENESIS or OVERDRIVE run for the agent leaderboard.",
         "developerName": "resonatingloop",
         "category": "Entertainment",
         "websiteURL": "https://www.ccru.cc",
